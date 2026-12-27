@@ -200,6 +200,42 @@ h3 {
   gap: 8px;
 }
 
+.language-switcher {
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px 7px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .06);
+  color: var(--muted);
+  font-size: .68rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.language-switcher a {
+  padding: 4px 5px;
+  border-radius: 999px;
+  transition: color 180ms ease, background 180ms ease;
+}
+
+.language-switcher a:hover {
+  background: rgba(255, 255, 255, .08);
+  color: var(--ink);
+}
+
+.language-switcher a[aria-current="page"] {
+  background: #f4f4f5;
+  color: #111;
+}
+
+.language-divider {
+  color: #555;
+}
+
 .nav-cta {
   min-height: 32px;
   display: inline-flex;

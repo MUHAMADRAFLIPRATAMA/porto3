@@ -19,16 +19,21 @@
       </a>
 
       <div class="nav-links">
-        <a href="#tentang">About</a>
-        <a href="#proyek">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#kontak">Contact</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#proyek">Project</a>
+        <a href="#skills">Keahlian</a>
+        <a href="#kontak">Kontak</a>
       </div>
 
       <div class="nav-actions">
-        <a class="nav-cta nav-cta-ghost" href="#kontak">Say hi</a>
+        <div class="language-switcher" role="group" aria-label="Pilihan bahasa">
+          <a href="index.html" hreflang="id" lang="id" aria-current="page">ID</a>
+          <span class="language-divider" aria-hidden="true">/</span>
+          <a href="en.html" hreflang="en" lang="en">EN</a>
+        </div>
+        <a class="nav-cta nav-cta-ghost" href="#kontak">Sapa</a>
         <a class="nav-cta nav-cta-solid" href="#proyek">
-          Work
+          Project
           <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
             <path d="M5 15 15 5m-8 0h8v8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
@@ -40,11 +45,11 @@
   <main id="main-content">
     <section class="hero" id="beranda">
       <div class="container hero-inner">
-        <p class="hero-badge"><span class="status-dot"></span> Available for work <span class="badge-divider">•</span> Indonesia</p>
+        <p class="hero-badge"><span class="status-dot"></span> Terbuka untuk peluang <span class="badge-divider">•</span> Indonesia</p>
 
         <h1>
           <span>Backend.</span>
-          <span>Network.</span>
+          <span>Jaringan.</span>
           <span class="gradient-text">DevOps.</span>
         </h1>
 
@@ -64,19 +69,19 @@
         </div>
 
         <div class="hero-meta" aria-hidden="true">
-          <span>Scroll to explore</span>
+          <span>Gulir untuk menjelajah</span>
           <span class="scroll-line"></span>
-          <span>Based in Indonesia</span>
+          <span>Berbasis di Indonesia</span>
         </div>
       </div>
     </section>
 
     <section class="section about" id="tentang">
       <div class="container">
-        <p class="section-kicker"><span>01</span> Tentang gw</p>
+        <p class="section-kicker"><span>01</span> Tentang saya</p>
 
         <div class="about-grid">
-          <h2>Bikin yang rumit<br>jadi <span class="gradient-text">keliatan mudah.</span></h2>
+          <h2>Bikin yang rumit<br>jadi <span class="gradient-text">kelihatan mudah.</span></h2>
           <div class="about-copy">
             <p>Halo, saya <strong>MUHAMAD RAFLI PRATAMA</strong>—seorang developer yang senang mengubah ide menjadi produk digital yang berguna.</p>
             <p>Saya fokus pada backend development, networking, dan DevOps. Membangun sistem yang stabil, aman, dan mudah dikembangkan.</p>
@@ -109,8 +114,8 @@
       <div class="container">
         <div class="section-heading-row">
           <div>
-            <p class="section-kicker"><span>02</span> Selected work</p>
-            <h2>Projects<span class="gradient-text">.</span></h2>
+            <p class="section-kicker"><span>02</span> Project pilihan</p>
+            <h2>Project<span class="gradient-text">.</span></h2>
           </div>
           <p>Project software development dan DevOps yang saya kembangkan.</p>
         </div>
@@ -152,7 +157,7 @@
               <div class="project-meta"><span>Marketplace</span><span>02</span></div>
               <h3>Ngulik</h3>
               <p>Marketplace jasa IT oleh mahasiswa untuk menghubungkan klien dengan penyedia jasa pengembangan web, aplikasi, dan solusi teknologi.</p>
-              <div class="project-tags"><span>React</span><span>JavaScript</span><span>Responsive</span></div>
+              <div class="project-tags"><span>React</span><span>JavaScript</span><span>Responsif</span></div>
               <a class="project-link" href="https://003-ngulik-web-pws.vercel.app/" target="_blank" rel="noopener noreferrer">
                 003-ngulik-web-pws.vercel.app
                 <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
@@ -171,7 +176,7 @@
               <div class="project-meta"><span>Marketplace</span><span>03</span></div>
               <h3>Habisin</h3>
               <p>Platform makanan surplus untuk menghubungkan penjual dan pembeli, lengkap dengan rekomendasi bahan surplus dari Habisin AI.</p>
-              <div class="project-tags"><span>Jetpack Compose</span><span>JavaScript</span><span>Responsive</span><span>AI</span></div>
+              <div class="project-tags"><span>Jetpack Compose</span><span>JavaScript</span><span>Responsif</span><span>AI</span></div>
               <a class="project-link" href="https://habisin.my.id" target="_blank" rel="noopener noreferrer">
                 habisin.my.id
                 <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
@@ -187,7 +192,7 @@
               <span class="project-badge">Live</span>
             </div>
             <div class="project-info">
-              <div class="project-meta"><span>QR Ordering</span><span>04</span></div>
+              <div class="project-meta"><span>Pesanan QR</span><span>04</span></div>
               <h3>ScanDine</h3>
               <p>Platform QR ordering untuk kafe dengan pesanan dari meja, pengelolaan menu, pesanan real-time, dan pembayaran QRIS atau tunai.</p>
               <div class="project-tags"><span>Python</span><span>SQLite</span><span>Docker</span><span>Laravel</span></div>
@@ -206,7 +211,7 @@
               <span class="project-badge">Live</span>
             </div>
             <div class="project-info">
-              <div class="project-meta"><span>AI Ordering</span><span>05</span></div>
+              <div class="project-meta"><span>Pesanan AI</span><span>05</span></div>
               <h3>ChatFlow UMKM</h3>
               <p>Aplikasi katalog dan pemesanan UMKM dengan chatbot AI, manajemen stok, serta notifikasi pesanan melalui Telegram.</p>
               <div class="project-tags"><span>Express</span><span>EJS</span><span>PostgreSQL</span><span>Gemini AI</span></div>
@@ -225,7 +230,7 @@
               <span class="project-badge">Live</span>
             </div>
             <div class="project-info">
-              <div class="project-meta"><span>AI Chatbot</span><span>06</span></div>
+              <div class="project-meta"><span>Chatbot AI</span><span>06</span></div>
               <h3>LaporFasilitas</h3>
               <p>Aplikasi pengaduan kerusakan fasilitas kampus berbasis AI chatbot dengan upload foto, kode tiket, dan pemantauan status perbaikan.</p>
               <div class="project-tags"><span>HTML</span><span>JavaScript</span><span>Supabase</span><span>Vercel</span></div>
@@ -248,10 +253,10 @@
           <article class="project-card">
             <div class="project-art">
               <img class="project-screenshot" src="images/proxmox-dashboard.svg" alt="Ilustrasi dashboard Proxmox VE - Virtualisasi server dan container" loading="lazy" decoding="async">
-              <span class="project-badge">Private</span>
+              <span class="project-badge">Pribadi</span>
             </div>
             <div class="project-info">
-              <div class="project-meta"><span>Infrastructure</span><span>07</span></div>
+              <div class="project-meta"><span>Infrastruktur</span><span>07</span></div>
               <h3>Proxmox VE</h3>
               <p>Virtualisasi server, VM, dan container dengan dashboard Proxmox VE untuk monitoring resource dan manajemen infrastruktur.</p>
               <div class="project-tags"><span>Proxmox VE</span><span>KVM</span><span>LXC</span><span>Linux</span></div>
@@ -267,13 +272,13 @@
           <article class="project-card">
             <div class="project-art">
               <img class="project-screenshot" src="images/hermes-agent.svg" alt="Ilustrasi Hermes Agent - Monitoring server dan alert Telegram" loading="lazy" decoding="async">
-              <span class="project-badge">Private</span>
+              <span class="project-badge">Pribadi</span>
             </div>
             <div class="project-info">
-              <div class="project-meta"><span>Server Monitoring</span><span>08</span></div>
+              <div class="project-meta"><span>Monitoring Server</span><span>08</span></div>
               <h3>Hermes</h3>
               <p>Hermes digunakan untuk mengatur dan memeriksa server saya tanpa mengubah apa pun, serta mengirim alert setiap 10 menit sekali ke Telegram.</p>
-              <div class="project-tags"><span>Read-only</span><span>Telegram</span><span>10 Menit</span></div>
+              <div class="project-tags"><span>Hanya baca</span><span>Telegram</span><span>10 Menit</span></div>
               <a class="project-link" href="https://hermes.serverrafli.my.id" target="_blank" rel="noopener noreferrer">
                 hermes.serverrafli.my.id
                 <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
@@ -286,10 +291,10 @@
           <article class="project-card">
             <div class="project-art">
               <img class="project-screenshot" src="images/n8n-workflows.svg" alt="Ilustrasi dashboard n8n - Workflow automation" loading="lazy" decoding="async">
-              <span class="project-badge">Private</span>
+              <span class="project-badge">Pribadi</span>
             </div>
             <div class="project-info">
-              <div class="project-meta"><span>Workflow Automation</span><span>09</span></div>
+              <div class="project-meta"><span>Otomatisasi Workflow</span><span>09</span></div>
               <h3>n8n</h3>
               <p>Workflow automation untuk integrasi layanan, pemrosesan data, dan notifikasi Telegram dalam satu dashboard.</p>
               <div class="project-tags"><span>n8n</span><span>Workflow</span><span>PostgreSQL</span><span>Telegram</span></div>
@@ -305,10 +310,10 @@
           <article class="project-card">
             <div class="project-art">
               <img class="project-screenshot" src="images/grafana-dashboard.svg" alt="Ilustrasi dashboard Grafana - Monitoring server dan alert" loading="lazy" decoding="async">
-              <span class="project-badge">Private</span>
+              <span class="project-badge">Pribadi</span>
             </div>
             <div class="project-info">
-              <div class="project-meta"><span>Observability</span><span>10</span></div>
+              <div class="project-meta"><span>Observabilitas</span><span>10</span></div>
               <h3>Grafana</h3>
               <p>Dashboard monitoring server untuk metrics, visualisasi resource, dan alerting dengan Grafana.</p>
               <div class="project-tags"><span>Grafana</span><span>Prometheus</span><span>Node Exporter</span><span>Alerting</span></div>
@@ -324,13 +329,13 @@
           <article class="project-card">
             <div class="project-art">
               <img class="project-screenshot" src="images/uptime-kuma-dashboard.svg" alt="Ilustrasi Uptime Kuma - Monitoring website dan alert Telegram" loading="lazy" decoding="async">
-              <span class="project-badge">Private</span>
+              <span class="project-badge">Pribadi</span>
             </div>
             <div class="project-info">
-              <div class="project-meta"><span>Uptime Monitoring</span><span>11</span></div>
+              <div class="project-meta"><span>Monitoring Uptime</span><span>11</span></div>
               <h3>Uptime Kuma</h3>
               <p>Uptime Kuma digunakan untuk memantau website dan mengirim alert ke Telegram saat terjadi downtime.</p>
-              <div class="project-tags"><span>Uptime Kuma</span><span>Monitoring</span><span>Telegram</span><span>Alert</span></div>
+              <div class="project-tags"><span>Uptime Kuma</span><span>Monitoring</span><span>Telegram</span><span>Peringatan</span></div>
               <a class="project-link" href="https://kuma.serverrafli.my.id" target="_blank" rel="noopener noreferrer">
                 kuma.serverrafli.my.id
                 <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
@@ -347,8 +352,8 @@
       <div class="container">
         <div class="section-heading-row skills-heading-row">
           <div>
-            <p class="section-kicker"><span>03</span> Skills</p>
-            <h2>Skills<span class="gradient-text">.</span></h2>
+            <p class="section-kicker"><span>03</span> Keahlian</p>
+            <h2>Keahlian<span class="gradient-text">.</span></h2>
           </div>
           <p>Teknologi yang saya gunakan untuk membangun sistem yang stabil, aman, dan mudah diskalakan.</p>
         </div>
@@ -397,7 +402,7 @@
           </article>
 
           <article class="skill-category">
-            <h3>Mobile &amp; Game Dev</h3>
+            <h3>Mobile &amp; Pengembangan Game</h3>
             <div class="skill-pills">
               <span class="skill-pill"><img class="skill-pill-logo" src="icons/kotlin.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Kotlin (Android Studio)</span>
               <span class="skill-pill"><img class="skill-pill-logo" src="icons/unrealengine.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Unreal Engine</span>
@@ -407,7 +412,7 @@
           </article>
 
           <article class="skill-category">
-            <h3>DevOps &amp; Infrastructure</h3>
+            <h3>DevOps &amp; Infrastruktur</h3>
             <div class="skill-pills">
               <span class="skill-pill"><img class="skill-pill-logo" src="icons/docker.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Docker</span>
               <span class="skill-pill"><img class="skill-pill-logo" src="icons/pm2.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">PM2</span>
@@ -429,7 +434,7 @@
           </article>
 
           <article class="skill-category">
-            <h3>AI &amp; Computer Vision</h3>
+            <h3>AI &amp; Visi Komputer</h3>
             <div class="skill-pills">
               <span class="skill-pill"><img class="skill-pill-logo" src="icons/googlegemini.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Google Gemini</span>
               <span class="skill-pill"><img class="skill-pill-logo" src="icons/opencv.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">OpenCV</span>
@@ -443,8 +448,8 @@
     <section class="contact-section" id="kontak">
       <div class="container">
         <div class="contact-card">
-          <p class="section-kicker"><span>04</span> Contact</p>
-          <h2>Ada project?<br><span class="gradient-text">Gw dengerin.</span></h2>
+          <p class="section-kicker"><span>04</span> Kontak</p>
+          <h2>Ada project?<br><span class="gradient-text">Saya dengar.</span></h2>
           <p>Saya selalu senang mendengar ide baru dan membuka peluang kolaborasi yang menarik.</p>
           <a class="contact-button" href="mailto:halo@raflipratama.id">
             <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
