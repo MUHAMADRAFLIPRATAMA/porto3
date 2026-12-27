@@ -1,0 +1,5 @@
+# Nama project Cloudflare Pages Anda.
+name = "portfolio"
+
+# Folder statis yang akan di-publish ke Cloudflare Pages.
+pages_build_output_dir = "./public"
