@@ -733,6 +733,20 @@ h3 {
   display: block;
 }
 
+.project-image-link {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.project-image-link:focus-visible {
+  outline-offset: -5px;
+}
+
+.project-image-link + .project-badge {
+  pointer-events: none;
+}
+
 .project-art svg,
 .project-screenshot {
   width: 100%;
