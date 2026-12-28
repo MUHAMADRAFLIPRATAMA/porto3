@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ringkasan audit keamanan project Beresin.">
+  <meta name="theme-color" content="#090909">
+  <title>Beresin — Ringkasan Audit Keamanan</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="audit-page">
+  <header class="audit-header">
+    <div class="container audit-header-inner">
+      <a class="brand" href="index.html" aria-label="Rafli, kembali ke beranda">
+        <span class="brand-logo" aria-hidden="true">R</span>
+        <span>Rafli<span class="brand-period">.</span></span>
+      </a>
+      <a class="audit-back" href="index.html#proyek">← Kembali ke project</a>
+    </div>
+  </header>
+
+  <main class="audit-main">
+    <div class="container">
+      <p class="section-kicker"><span>01</span> Beresin / Security</p>
+      <div class="audit-heading">
+        <div>
+          <h1>Ringkasan Audit <span class="gradient-text">Keamanan</span></h1>
+          <p>Ringkasan temuan keamanan untuk project Beresin.</p>
+        </div>
+        <a class="button button-ghost" href="https://beresinser.my.id" target="_blank" rel="noopener noreferrer">
+          Buka Beresin
+          <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
+            <path d="M5 15 15 5m-8 0h8v8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+
+      <p class="audit-note">Catatan: tabel ini merupakan transkripsi dari gambar ringkasan audit yang diunggah, bukan hasil audit baru.</p>
+
+      <div class="audit-table-wrapper">
+        <table class="audit-table">
+          <thead>
+            <tr>
+              <th scope="col">Area</th>
+              <th scope="col">Status</th>
+              <th scope="col">Detail</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">SQL injection</th><td><span class="status-badge status-good">Dicek</span></td><td>Tidak terdeteksi dari static scan; belum full authenticated test</td></tr>
+            <tr><th scope="row">XSS</th><td><span class="status-badge status-good">Dicek</span></td><td>ZAP pass; frontend raw HTML sink belum ditemukan</td></tr>
+            <tr><th scope="row">CSRF</th><td><span class="status-badge status-warning">Dicek sebagian</span></td><td>ZAP pass; API bearer-token, cookie flow belum penuh</td></tr>
+            <tr><th scope="row">SSRF</th><td><span class="status-badge status-good">Dicek</span></td><td>Tidak ada URL arbitrary backend yang ditemukan</td></tr>
+            <tr><th scope="row">CORS</th><td><span class="status-badge status-good">Dicek + diperketat</span></td><td>Whitelist origin, method tidak lagi *</td></tr>
+            <tr><th scope="row">RCE</th><td><span class="status-badge status-good">Dicek</span></td><td>Tidak ditemukan eval, exec, system, shell_exec</td></tr>
+            <tr><th scope="row">Prompt injection</th><td><span class="status-badge status-good">Dicek + test ada</span></td><td>Guardrail dan ownership AI diuji</td></tr>
+            <tr><th scope="row">Session hijacking</th><td><span class="status-badge status-danger">Belum tuntas</span></td><td>Frontend masih localStorage/cookie JS</td></tr>
+            <tr><th scope="row">Exposed API keys</th><td><span class="status-badge status-danger">Belum tuntas</span></td><td>Secret wajib dirotasi</td></tr>
+            <tr><th scope="row">Unauthenticated endpoints</th><td><span class="status-badge status-good">Dicek</span></td><td>Admin memakai auth:sanctum + role:admin</td></tr>
+            <tr><th scope="row">Mass assignment</th><td><span class="status-badge status-good">Dicek</span></td><td>Validated input dan model protection dipakai</td></tr>
+            <tr><th scope="row">Webhook</th><td><span class="status-badge status-warning">Sebagian aman</span></td><td>Signature + timestamp ada; replay test perlu diperluas</td></tr>
+            <tr><th scope="row">Public storage</th><td><span class="status-badge status-good">Dicek</span></td><td>Upload default disk private; public disk tetap tersedia</td></tr>
+            <tr><th scope="row">Input validation</th><td><span class="status-badge status-good">Dicek</span></td><td>FormRequest/controller validation luas</td></tr>
+            <tr><th scope="row">File upload</th><td><span class="status-badge status-good">Diperketat</span></td><td>MIME, ukuran, re-encode image, random filename</td></tr>
+            <tr><th scope="row">AI permissions</th><td><span class="status-badge status-warning">Sebagian aman</span></td><td>Ownership conversation/order dicek</td></tr>
+            <tr><th scope="row">Privilege escalation</th><td><span class="status-badge status-warning">Sebagian aman</span></td><td>Middleware admin/provider ada; dynamic matrix belum</td></tr>
+            <tr><th scope="row">Authentication bypass</th><td><span class="status-badge status-warning">Dicek sebagian</span></td><td>Route protected; full negative test belum</td></tr>
+            <tr><th scope="row">Order authorization</th><td><span class="status-badge status-good">Aman dari source</span></td><td>Policy + participant check</td></tr>
+            <tr><th scope="row">Rate limiting</th><td><span class="status-badge status-good">Diperiksa</span></td><td>Login, OTP, AI, upload, webhook, API tersedia</td></tr>
+            <tr><th scope="row">Security headers</th><td><span class="status-badge status-good">Diperketat</span></td><td>CSP, HSTS, COOP, COEP, CORP, cache, frame deny</td></tr>
+            <tr><th scope="row">ZAP baseline</th><td><span class="status-badge status-good">Lulus</span></td><td>57 PASS, 0 FAIL, 11 WARN</td></tr>
+            <tr><th scope="row">ZAP scope</th><td><span class="status-badge status-warning">Terbatas</span></td><td>Hanya 3 URL publik, belum auth/admin</td></tr>
+            <tr><th scope="row">Frontend token flow</th><td><span class="status-badge status-danger">Risiko tinggi</span></td><td>OAuth token lewat URL/hash; perlu PKCE</td></tr>
+            <tr><th scope="row">Frontend admin guard</th><td><span class="status-badge status-warning">Risiko medium</span></td><td>UI bisa dimanipulasi; backend wajib menolak</td></tr>
+            <tr><th scope="row">Frontend media URL</th><td><span class="status-badge status-warning">Risiko medium</span></td><td>http, data:, blob: terlalu bebas</td></tr>
+            <tr><th scope="row">Frontend CSP</th><td><span class="status-badge status-info">Risiko rendah</span></td><td>Masih unsafe-inline/wildcard HTTPS</td></tr>
+            <tr><th scope="row">Test suite</th><td><span class="status-badge status-danger">Belum lulus</span></td><td>DB test 127.0.0.1:5433 tidak tersedia</td></tr>
+            <tr><th scope="row">Secret rotation</th><td><span class="status-badge status-danger">Belum dilakukan</span></td><td>APP_KEY, OAuth, DB, webhook, Cloudflare token</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer class="audit-footer">
+    <div class="container">Ringkasan audit keamanan Beresin · Portofolio MUHAMAD RAFLI PRATAMA</div>
+  </footer>
+</body>
+</html>

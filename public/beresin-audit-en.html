@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Security audit summary for the Beresin project.">
+  <meta name="theme-color" content="#090909">
+  <title>Beresin — Security Audit Summary</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="audit-page">
+  <header class="audit-header">
+    <div class="container audit-header-inner">
+      <a class="brand" href="en.html" aria-label="Rafli, back to home">
+        <span class="brand-logo" aria-hidden="true">R</span>
+        <span>Rafli<span class="brand-period">.</span></span>
+      </a>
+      <a class="audit-back" href="en.html#proyek">← Back to projects</a>
+    </div>
+  </header>
+
+  <main class="audit-main">
+    <div class="container">
+      <p class="section-kicker"><span>01</span> Beresin / Security</p>
+      <div class="audit-heading">
+        <div>
+          <h1>Security Audit <span class="gradient-text">Summary</span></h1>
+          <p>A summary of security findings for the Beresin project.</p>
+        </div>
+        <a class="button button-ghost" href="https://beresinser.my.id" target="_blank" rel="noopener noreferrer">
+          Open Beresin
+          <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
+            <path d="M5 15 15 5m-8 0h8v8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+
+      <p class="audit-note">Note: this table is a transcription of the uploaded audit summary image, not a new audit.</p>
+
+      <div class="audit-table-wrapper">
+        <table class="audit-table">
+          <thead>
+            <tr>
+              <th scope="col">Area</th>
+              <th scope="col">Status</th>
+              <th scope="col">Detail</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">SQL injection</th><td><span class="status-badge status-good">Checked</span></td><td>Not detected from static scan; full authenticated test not yet run</td></tr>
+            <tr><th scope="row">XSS</th><td><span class="status-badge status-good">Checked</span></td><td>ZAP pass; frontend raw HTML sink not found</td></tr>
+            <tr><th scope="row">CSRF</th><td><span class="status-badge status-warning">Partially checked</span></td><td>ZAP pass; API bearer-token and cookie flow not complete</td></tr>
+            <tr><th scope="row">SSRF</th><td><span class="status-badge status-good">Checked</span></td><td>No arbitrary backend URL found</td></tr>
+            <tr><th scope="row">CORS</th><td><span class="status-badge status-good">Checked + hardened</span></td><td>Origin whitelist; method no longer *</td></tr>
+            <tr><th scope="row">RCE</th><td><span class="status-badge status-good">Checked</span></td><td>No eval, exec, system, or shell_exec found</td></tr>
+            <tr><th scope="row">Prompt injection</th><td><span class="status-badge status-good">Checked + tested</span></td><td>Guardrails and AI ownership tested</td></tr>
+            <tr><th scope="row">Session hijacking</th><td><span class="status-badge status-danger">Incomplete</span></td><td>Frontend still uses localStorage/JS cookies</td></tr>
+            <tr><th scope="row">Exposed API keys</th><td><span class="status-badge status-danger">Incomplete</span></td><td>Secrets must be rotated</td></tr>
+            <tr><th scope="row">Unauthenticated endpoints</th><td><span class="status-badge status-good">Checked</span></td><td>Admin uses auth:sanctum + role:admin</td></tr>
+            <tr><th scope="row">Mass assignment</th><td><span class="status-badge status-good">Checked</span></td><td>Validated input and model protection used</td></tr>
+            <tr><th scope="row">Webhook</th><td><span class="status-badge status-warning">Partially secure</span></td><td>Signature + timestamp present; replay test needs expansion</td></tr>
+            <tr><th scope="row">Public storage</th><td><span class="status-badge status-good">Checked</span></td><td>Upload defaults to private disk; public disk still available</td></tr>
+            <tr><th scope="row">Input validation</th><td><span class="status-badge status-good">Checked</span></td><td>Broad FormRequest/controller validation</td></tr>
+            <tr><th scope="row">File upload</th><td><span class="status-badge status-good">Hardened</span></td><td>MIME, size, image re-encode, random filename</td></tr>
+            <tr><th scope="row">AI permissions</th><td><span class="status-badge status-warning">Partially secure</span></td><td>Conversation/order ownership checked</td></tr>
+            <tr><th scope="row">Privilege escalation</th><td><span class="status-badge status-warning">Partially secure</span></td><td>Admin/provider middleware present; dynamic matrix not complete</td></tr>
+            <tr><th scope="row">Authentication bypass</th><td><span class="status-badge status-warning">Partially checked</span></td><td>Protected routes; full negative tests not complete</td></tr>
+            <tr><th scope="row">Order authorization</th><td><span class="status-badge status-good">Secure from source</span></td><td>Policy + participant check</td></tr>
+            <tr><th scope="row">Rate limiting</th><td><span class="status-badge status-good">Reviewed</span></td><td>Login, OTP, AI, upload, webhook, API available</td></tr>
+            <tr><th scope="row">Security headers</th><td><span class="status-badge status-good">Hardened</span></td><td>CSP, HSTS, COOP, COEP, CORP, cache, frame deny</td></tr>
+            <tr><th scope="row">ZAP baseline</th><td><span class="status-badge status-good">Passed</span></td><td>57 PASS, 0 FAIL, 11 WARN</td></tr>
+            <tr><th scope="row">ZAP scope</th><td><span class="status-badge status-warning">Limited</span></td><td>Only 3 public URLs; auth/admin not covered</td></tr>
+            <tr><th scope="row">Frontend token flow</th><td><span class="status-badge status-danger">High risk</span></td><td>OAuth token via URL/hash; PKCE needed</td></tr>
+            <tr><th scope="row">Frontend admin guard</th><td><span class="status-badge status-warning">Medium risk</span></td><td>UI can be manipulated; backend must reject</td></tr>
+            <tr><th scope="row">Frontend media URL</th><td><span class="status-badge status-warning">Medium risk</span></td><td>http, data:, blob: too permissive</td></tr>
+            <tr><th scope="row">Frontend CSP</th><td><span class="status-badge status-info">Low risk</span></td><td>Still unsafe-inline/wildcard HTTPS</td></tr>
+            <tr><th scope="row">Test suite</th><td><span class="status-badge status-danger">Failed</span></td><td>DB test 127.0.0.1:5433 unavailable</td></tr>
+            <tr><th scope="row">Secret rotation</th><td><span class="status-badge status-danger">Not done</span></td><td>APP_KEY, OAuth, DB, webhook, Cloudflare token</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer class="audit-footer">
+    <div class="container">Beresin security audit summary · MUHAMAD RAFLI PRATAMA portfolio</div>
+  </footer>
+</body>
+</html>
