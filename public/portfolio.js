@@ -65,7 +65,6 @@
 
     const spin = () => {
       if (motionQuery.matches) {
-        // Keep feedback visible without asking reduced-motion users to watch a spin.
         card.classList.add('is-highlighted');
         card.setAttribute('aria-pressed', 'true');
         card.style.setProperty('--foil-opacity', '0.55');
@@ -80,7 +79,6 @@
 
       window.clearTimeout(spinTimer);
       rotor.dataset.spin = 'false';
-      // Restart the animation even when the card is clicked repeatedly.
       void rotor.offsetWidth;
       rotor.dataset.spin = 'true';
       card.setAttribute('aria-pressed', 'true');
