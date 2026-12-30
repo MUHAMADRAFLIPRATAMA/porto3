@@ -4,11 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="MUHAMAD RAFLI PRATAMA portfolio — Backend, Networking &amp; DevOps. Explore my projects, skills, and how to get in touch.">
-  <meta name="theme-color" content="#090909">
+  <meta name="theme-color" content="#080b17">
   <title>MUHAMAD RAFLI PRATAMA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="portfolio.css?v=1">
+  <script src="portfolio.js?v=1" defer></script>
 </head>
-<body>
+<body class="portfolio-page">
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
@@ -18,7 +23,11 @@
         <span>Rafli<span class="brand-period">.</span></span>
       </a>
 
-      <div class="nav-links">
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span>Menu</span>
+        <svg aria-hidden="true" viewBox="0 0 20 20" fill="none"><path d="M4 6h12M4 10h12M4 14h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <div class="nav-links" id="nav-links">
         <a href="#tentang">About</a>
         <a href="#proyek">Projects</a>
         <a href="#skills">Skills</a>
@@ -43,43 +52,42 @@
   </header>
 
   <main id="main-content">
-    <section class="hero" id="beranda">
-      <div class="container hero-inner">
-        <p class="hero-badge">Indonesia</p>
-
-        <h1>
-          <span>Backend.</span>
-          <span>Network.</span>
-          <span class="gradient-text">DevOps.</span>
-        </h1>
-
-        <div class="hero-bottom">
-          <p class="hero-description">
-            I'm a backend developer focused on networking and DevOps, passionate about building stable, secure, and scalable systems.
-          </p>
+    <section class="hero portfolio-hero" id="beranda">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <p class="hero-badge"><span class="status-dot" aria-hidden="true"></span><span>Open to collaborate</span><span class="badge-divider" aria-hidden="true">•</span><span>Indonesia</span></p>
+          <p class="hero-eyebrow">Hello, I'm Rafli Pratama</p>
+          <h1>
+            <span>Backend.</span>
+            <span>Network.</span>
+            <span class="serif-accent gradient-text">DevOps.</span>
+          </h1>
+          <p class="hero-description">I'm a backend developer focused on networking and DevOps, passionate about building stable, secure, and scalable systems.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#proyek">
-              View projects
-              <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
-                <path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
+            <a class="button button-primary" href="#proyek">View projects<svg aria-hidden="true" viewBox="0 0 20 20" fill="none"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
             <a class="button button-ghost" href="#kontak">Let's talk</a>
-            <a class="button button-ghost" href="https://github.com/MUHAMADRAFLIPRATAMA" target="_blank" rel="noopener noreferrer" aria-label="GitHub @MUHAMADRAFLIPRATAMA">
-              GitHub
-              <svg aria-hidden="true" viewBox="0 0 20 20" fill="none">
-                <path d="M5 15 15 5m-8 0h8v8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </a>
+            <a class="button button-ghost" href="https://github.com/MUHAMADRAFLIPRATAMA" target="_blank" rel="noopener noreferrer" aria-label="GitHub @MUHAMADRAFLIPRATAMA">GitHub<svg aria-hidden="true" viewBox="0 0 20 20" fill="none"><path d="M5 15 15 5m-8 0h8v8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           </div>
         </div>
-
-        <div class="hero-meta" aria-hidden="true">
-          <span>Scroll to explore</span>
-          <span class="scroll-line"></span>
-          <span>Based in Indonesia</span>
+        <div class="identity-stage">
+          <div class="lanyard" aria-hidden="true"></div>
+          <div class="identity-rotor" data-spin="false">
+            <div class="identity-card" role="button" tabindex="0" aria-pressed="false" aria-label="Spin identity card" aria-describedby="identity-hint">
+              <div class="identity-card-top"><span class="identity-mark" aria-hidden="true">R<span>✳</span></span><span class="identity-id">MRP / 001</span></div>
+              <div class="identity-photo"><img src="images/rafli-avatar.jpg" alt="Muhamad Rafli Pratama" width="460" height="460"><span class="identity-photo-label">DEVELOPER<br>&amp; PROBLEM SOLVER</span></div>
+              <div class="identity-name"><p>MUHAMAD RAFLI</p><h2>Pratama<span>.</span></h2><p class="identity-handle">@raflipratama</p></div>
+              <div class="identity-bottom"><span class="barcode" aria-hidden="true"></span><span>BACKEND · NETWORK<br>· DEVOPS</span></div>
+            </div>
+          </div>
+          <span class="identity-hint" id="identity-hint">Click card to spin ↻</span>
         </div>
       </div>
+      <div class="container quick-links" aria-label="Quick links">
+        <a class="quick-link" href="#proyek"><span class="quick-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5h16v13H4zM4 10h16M10 10v8.5" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span><span><strong>Selected work</strong><small>11 projects I have built</small></span><span class="quick-arrow" aria-hidden="true">↗</span></a>
+        <a class="quick-link" href="https://github.com/MUHAMADRAFLIPRATAMA" target="_blank" rel="noopener noreferrer"><span class="quick-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2a9.8 9.8 0 0 0-3.1 19.1c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .8.1-.7.4-1.1.6-1.4-2.2-.2-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.2-.4-1.2.1-2.6 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.6.6.7 1 1.6 1 2.7 0 3.8-2.4 4.7-4.6 4.9.4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A9.8 9.8 0 0 0 12 2.2Z"/></svg></span><span><strong>GitHub</strong><small>@MUHAMADRAFLIPRATAMA</small></span><span class="quick-arrow" aria-hidden="true">↗</span></a>
+        <a class="quick-link" href="mailto:halo@raflipratama.id"><span class="quick-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>Email me</strong><small>halo@raflipratama.id</small></span><span class="quick-arrow" aria-hidden="true">↗</span></a>
+      </div>
+      <div class="container hero-meta"><span>11 projects · 3 core skills</span><span class="scroll-line" aria-hidden="true"></span><span>Based in Indonesia</span></div>
     </section>
 
     <section class="section about" id="tentang">
@@ -135,7 +143,7 @@
           <article class="project-card">
             <div class="project-art">
               <a class="project-image-link" href="https://beresinser.my.id" target="_blank" rel="noopener noreferrer" aria-label="Visit the Beresin website">
-                <img class="project-screenshot" src="images/beresin-website.png" alt="Beresin website view - Campus student services marketplace" loading="lazy" decoding="async">
+                <img class="project-screenshot" src="images/beresin-website.png" alt="Beresin website view - Campus student services marketplace" decoding="async">
               </a>
               <span class="project-badge">Live</span>
             </div>
@@ -164,8 +172,8 @@
             <div class="project-art">
               <a class="project-image-link" href="https://003-ngulik-web-pws.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Visit the Ngulik website">
                 <picture>
-                  <source media="(max-width: 960px)" srcset="images/ngulik-website.png">
-                  <img class="project-screenshot" src="images/ngulik-mobile.png" alt="Ngulik view - IT student services marketplace" loading="lazy" decoding="async">
+                  <source media="(max-width: 700px)" srcset="images/ngulik-mobile.png">
+                  <img class="project-screenshot" src="images/ngulik-website.png" alt="Ngulik view - IT student services marketplace" decoding="async">
                 </picture>
               </a>
               <span class="project-badge">Live</span>
@@ -187,7 +195,7 @@
           <article class="project-card">
             <div class="project-art">
               <a class="project-image-link" href="https://habisin.my.id" target="_blank" rel="noopener noreferrer" aria-label="Visit the Habisin website">
-                <img class="project-screenshot" src="images/habisin-website.png" alt="Habisin website view - Surplus food" loading="lazy" decoding="async">
+                <img class="project-screenshot" src="images/habisin-website.png" alt="Habisin website view - Surplus food" decoding="async">
               </a>
               <span class="project-badge">Live</span>
             </div>
@@ -208,7 +216,7 @@
           <article class="project-card">
             <div class="project-art">
               <a class="project-image-link" href="https://scandiner.my.id" target="_blank" rel="noopener noreferrer" aria-label="Visit the ScanDine website">
-                <img class="project-screenshot" src="images/scandiner-website.png" alt="ScanDine website view - Order food without queuing" loading="lazy" decoding="async">
+                <img class="project-screenshot" src="images/scandiner-website.png" alt="ScanDine website view - Order food without queuing" decoding="async">
               </a>
               <span class="project-badge">Live</span>
             </div>
@@ -229,7 +237,7 @@
           <article class="project-card">
             <div class="project-art">
               <a class="project-image-link" href="https://paw.serverrafli.my.id" target="_blank" rel="noopener noreferrer" aria-label="Visit the ChatFlow UMKM website">
-                <img class="project-screenshot" src="images/chatflow-website.png" alt="ChatFlow UMKM website view - Product catalog and ordering" loading="lazy" decoding="async">
+                <img class="project-screenshot" src="images/chatflow-website.png" alt="ChatFlow UMKM website view - Product catalog and ordering" decoding="async">
               </a>
               <span class="project-badge">Live</span>
             </div>
@@ -250,7 +258,7 @@
           <article class="project-card">
             <div class="project-art">
               <a class="project-image-link" href="https://laporanfasilitas.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Visit the LaporFasilitas website">
-                <img class="project-screenshot" src="images/laporfasilitas-website.png" alt="LaporFasilitas website view - AI chatbot campus facility complaints" loading="lazy" decoding="async">
+                <img class="project-screenshot" src="images/laporfasilitas-website.png" alt="LaporFasilitas website view - AI chatbot campus facility complaints" decoding="async">
               </a>
               <span class="project-badge">Live</span>
             </div>
@@ -278,7 +286,7 @@
           <article class="project-card">
             <div class="project-art">
               <a class="project-image-link" href="https://proxmox.serverrafli.my.id" target="_blank" rel="noopener noreferrer" aria-label="Visit the Proxmox VE website">
-                <img class="project-screenshot" src="images/proxmox-dashboard.svg" alt="Proxmox VE dashboard illustration - Server and container virtualization" loading="lazy" decoding="async">
+                <img class="project-screenshot" src="images/proxmox-dashboard.svg" alt="Proxmox VE dashboard illustration - Server and container virtualization" decoding="async">
               </a>
               <span class="project-badge">Private</span>
             </div>
@@ -299,7 +307,7 @@
           <article class="project-card">
             <div class="project-art">
               <a class="project-image-link" href="https://hermes.serverrafli.my.id" target="_blank" rel="noopener noreferrer" aria-label="Visit the Hermes website">
-                <img class="project-screenshot" src="images/hermes-agent.svg" alt="Hermes Agent illustration - Server monitoring and Telegram alerts" loading="lazy" decoding="async">
+                <img class="project-screenshot" src="images/hermes-agent.svg" alt="Hermes Agent illustration - Server monitoring and Telegram alerts" decoding="async">
               </a>
               <span class="project-badge">Private</span>
             </div>
@@ -320,7 +328,7 @@
           <article class="project-card">
             <div class="project-art">
               <a class="project-image-link" href="https://n8n.serverrafli.my.id" target="_blank" rel="noopener noreferrer" aria-label="Visit the n8n website">
-                <img class="project-screenshot" src="images/n8n-workflows.svg" alt="n8n dashboard illustration - Workflow automation" loading="lazy" decoding="async">
+                <img class="project-screenshot" src="images/n8n-workflows.svg" alt="n8n dashboard illustration - Workflow automation" decoding="async">
               </a>
               <span class="project-badge">Private</span>
             </div>
@@ -341,7 +349,7 @@
           <article class="project-card">
             <div class="project-art">
               <a class="project-image-link" href="https://serverrafli.my.id" target="_blank" rel="noopener noreferrer" aria-label="Visit the Grafana website">
-                <img class="project-screenshot" src="images/grafana-dashboard.svg" alt="Grafana dashboard illustration - Server monitoring and alerts" loading="lazy" decoding="async">
+                <img class="project-screenshot" src="images/grafana-dashboard.svg" alt="Grafana dashboard illustration - Server monitoring and alerts" decoding="async">
               </a>
               <span class="project-badge">Private</span>
             </div>
@@ -362,7 +370,7 @@
           <article class="project-card">
             <div class="project-art">
               <a class="project-image-link" href="https://kuma.serverrafli.my.id" target="_blank" rel="noopener noreferrer" aria-label="Visit the Uptime Kuma website">
-                <img class="project-screenshot" src="images/uptime-kuma-dashboard.svg" alt="Uptime Kuma illustration - Website monitoring and Telegram alerts" loading="lazy" decoding="async">
+                <img class="project-screenshot" src="images/uptime-kuma-dashboard.svg" alt="Uptime Kuma illustration - Website monitoring and Telegram alerts" decoding="async">
               </a>
               <span class="project-badge">Private</span>
             </div>
@@ -397,83 +405,83 @@
           <article class="skill-category">
             <h3>Frontend</h3>
             <div class="skill-pills">
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/react.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">React.js</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/nextdotjs.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Next.js</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/tailwindcss.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Tailwind CSS</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/framer.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Framer Motion</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/typescript.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">TypeScript</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/vite.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Vite</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/threedotjs.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Three.js</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/greensock.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">GSAP</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/react.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">React.js</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/nextdotjs.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Next.js</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/tailwindcss.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Tailwind CSS</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/framer.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Framer Motion</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/typescript.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">TypeScript</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/vite.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Vite</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/threedotjs.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Three.js</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/greensock.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">GSAP</span>
             </div>
           </article>
 
           <article class="skill-category">
             <h3>Backend</h3>
             <div class="skill-pills">
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/nodedotjs.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Node.js</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/express.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Express.js</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/laravel.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Laravel</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/springboot.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Spring Boot</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/php.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">PHP</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/javascript.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">JavaScript</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/python.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Python</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/fastapi.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">FastAPI</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/rust.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Rust</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/nodedotjs.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Node.js</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/express.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Express.js</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/laravel.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Laravel</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/springboot.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Spring Boot</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/php.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">PHP</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/javascript.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">JavaScript</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/python.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Python</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/fastapi.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">FastAPI</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/rust.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Rust</span>
             </div>
           </article>
 
           <article class="skill-category">
             <h3>Database &amp; ORM</h3>
             <div class="skill-pills">
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/mysql.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">MySQL</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/prisma.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Prisma</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/sequelize.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Sequelize</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/postgresql.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">PostgreSQL</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/mariadb.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">MariaDB</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/supabase.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Supabase</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/sqlite.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">SQLite</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/mysql.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">MySQL</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/prisma.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Prisma</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/sequelize.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Sequelize</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/postgresql.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">PostgreSQL</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/mariadb.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">MariaDB</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/supabase.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Supabase</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/sqlite.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">SQLite</span>
             </div>
           </article>
 
           <article class="skill-category">
             <h3>Mobile &amp; Game Dev</h3>
             <div class="skill-pills">
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/kotlin.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Kotlin (Android Studio)</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/unrealengine.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Unreal Engine</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/flutter.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Flutter</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/dart.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Dart</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/kotlin.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Kotlin (Android Studio)</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/unrealengine.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Unreal Engine</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/flutter.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Flutter</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/dart.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Dart</span>
             </div>
           </article>
 
           <article class="skill-category">
             <h3>DevOps &amp; Infrastructure</h3>
             <div class="skill-pills">
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/docker.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Docker</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/pm2.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">PM2</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/casaos.ico" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">CasaOS</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/git.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Git</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/nbn.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">NBN</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/vercel.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Vercel</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/cloudflare.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Cloudflare</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/docker.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Docker</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/pm2.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">PM2</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/casaos.ico" alt="" aria-hidden="true" width="18" height="18" decoding="async">CasaOS</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/git.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Git</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/nbn.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">NBN</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/vercel.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Vercel</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/cloudflare.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Cloudflare</span>
             </div>
           </article>
 
           <article class="skill-category">
             <h3>Hardware/IoT</h3>
             <div class="skill-pills">
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/espressif.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">ESP32</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/nfc.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">RC522 (NFC)</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/arduino.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Arduino</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/espressif.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">ESP32</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/nfc.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">RC522 (NFC)</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/arduino.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Arduino</span>
             </div>
           </article>
 
           <article class="skill-category">
             <h3>AI &amp; Computer Vision</h3>
             <div class="skill-pills">
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/googlegemini.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">Google Gemini</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/opencv.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">OpenCV</span>
-              <span class="skill-pill"><img class="skill-pill-logo" src="icons/numpy.svg" alt="" aria-hidden="true" width="18" height="18" loading="lazy" decoding="async">NumPy</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/googlegemini.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">Google Gemini</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/opencv.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">OpenCV</span>
+              <span class="skill-pill"><img class="skill-pill-logo" src="icons/numpy.svg" alt="" aria-hidden="true" width="18" height="18" decoding="async">NumPy</span>
             </div>
           </article>
         </div>
