@@ -250,13 +250,6 @@
   line-height: 1.75;
 }
 
-.portfolio-page .hero-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 30px;
-}
-
 .portfolio-page .button {
   min-height: 46px;
   border-radius: 12px;
@@ -538,7 +531,7 @@
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 12px;
   margin-top: 62px;
 }
@@ -1049,6 +1042,10 @@
     width: min(100%, 350px);
   }
 
+  .portfolio-page .quick-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .portfolio-page .skill-categories {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1280,14 +1277,6 @@
 
   .portfolio-page .hero h1 {
     font-size: clamp(3.35rem, 17vw, 4.8rem);
-  }
-
-  .portfolio-page .hero-actions {
-    flex-direction: column;
-  }
-
-  .portfolio-page .hero-actions .button {
-    width: 100%;
   }
 
   .portfolio-page .identity-stage {
