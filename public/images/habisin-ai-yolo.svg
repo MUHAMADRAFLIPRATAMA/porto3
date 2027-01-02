@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-labelledby="title description">
+  <title id="title">Habisin AI YOLOv11 Computer Vision illustration</title>
+  <desc id="description">A dark Computer Vision workspace illustrating YOLOv11 object detection across 30 classes with a 0.1 confidence threshold.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141827"/>
+      <stop offset="1" stop-color="#0a0d16"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a9b8ff"/>
+      <stop offset="0.55" stop-color="#d2b4ff"/>
+      <stop offset="1" stop-color="#8de6d0"/>
+    </linearGradient>
+    <radialGradient id="glowViolet" cx="35%" cy="45%" r="50%">
+      <stop offset="0" stop-color="#9b8cff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#9b8cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowMint" cx="80%" cy="75%" r="45%">
+      <stop offset="0" stop-color="#8de6b0" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#8de6b0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#9ea9d4" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1400" height="1000" fill="url(#bg)"/>
+  <rect width="1400" height="1000" fill="url(#grid)"/>
+  <rect width="1400" height="1000" fill="url(#glowViolet)"/>
+  <rect width="1400" height="1000" fill="url(#glowMint)"/>
+
+  <!-- Top bar -->
+  <rect x="0" y="0" width="1400" height="84" fill="#101320" fill-opacity="0.9"/>
+  <path d="M0 84H1400" stroke="#2c334d" stroke-width="1.5"/>
+
+  <g font-family="Arial, sans-serif">
+    <circle cx="52" cy="42" r="16" fill="url(#accent)"/>
+    <path d="M44 42h16M52 34v16" stroke="#11162b" stroke-width="3" stroke-linecap="round"/>
+    <text x="84" y="50" fill="#f5f4ef" font-size="24" font-weight="700">Habisin AI</text>
+    <rect x="234" y="25" width="118" height="34" rx="17" fill="#9b8cff" fill-opacity="0.18" stroke="#9b8cff" stroke-opacity="0.45"/>
+    <text x="293" y="48" text-anchor="middle" fill="#d2b4ff" font-size="16" font-weight="600">YOLOv11</text>
+
+    <text x="1340" y="49" text-anchor="end" fill="#8de6b0" font-size="16" font-weight="600">● ML · DL · CV Pipeline</text>
+  </g>
+
+  <!-- Main detection viewport -->
+  <rect x="64" y="132" width="820" height="720" rx="28" fill="#0d111d" stroke="#2f3754" stroke-width="2"/>
+  <rect x="92" y="160" width="764" height="664" rx="18" fill="#121728" stroke="#262d46" stroke-width="1.5"/>
+
+  <!-- Subtle scanner crosshairs / corner brackets -->
+  <g stroke="#a9b8ff" stroke-opacity="0.45" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M126 218v-28h28"/>
+    <path d="M822 218v-28h-28"/>
+    <path d="M126 766v28h28"/>
+    <path d="M822 766v28h-28"/>
+  </g>
+
+  <!-- Stylized ingredient silhouettes inside detection boxes -->
+  <g opacity="0.9">
+    <!-- Box 1: Top-left object -->
+    <rect x="176" y="248" width="290" height="270" rx="14" fill="#9b8cff" fill-opacity="0.08" stroke="#b7a9ff" stroke-width="3.5"/>
+    <rect x="176" y="212" width="168" height="36" rx="8" fill="#b7a9ff"/>
+    <text x="190" y="236" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#11162b">class_01 · 0.84</text>
+    <circle cx="321" cy="390" r="78" fill="#f4b48e" fill-opacity="0.22" stroke="#f4b48e" stroke-opacity="0.65" stroke-width="3"/>
+    <path d="M292 332c14-18 42-18 56 0" fill="none" stroke="#8de6b0" stroke-width="6" stroke-linecap="round"/>
+
+    <!-- Box 2: Right object -->
+    <rect x="498" y="316" width="286" height="304" rx="14" fill="#8de6b0" fill-opacity="0.08" stroke="#8de6b0" stroke-width="3.5"/>
+    <rect x="498" y="280" width="168" height="36" rx="8" fill="#8de6b0"/>
+    <text x="512" y="304" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#11162b">class_14 · 0.62</text>
+    <rect x="556" y="388" width="170" height="162" rx="34" fill="#a9b8ff" fill-opacity="0.18" stroke="#a9b8ff" stroke-opacity="0.6" stroke-width="3"/>
+    <circle cx="641" cy="469" r="36" fill="#d2b4ff" fill-opacity="0.32"/>
+
+    <!-- Box 3: Bottom-left low-confidence detection showing 0.1 threshold -->
+    <rect x="210" y="556" width="256" height="202" rx="14" fill="#d2b4ff" fill-opacity="0.06" stroke="#d2b4ff" stroke-width="3" stroke-dasharray="10 8"/>
+    <rect x="210" y="520" width="174" height="36" rx="8" fill="#d2b4ff"/>
+    <text x="224" y="544" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#11162b">class_27 · 0.14</text>
+    <ellipse cx="338" cy="662" rx="84" ry="46" fill="#8de6d0" fill-opacity="0.16" stroke="#8de6d0" stroke-opacity="0.55" stroke-width="3"/>
+  </g>
+
+  <!-- Right side panel -->
+  <g font-family="Arial, sans-serif">
+    <!-- Card 1: Model -->
+    <rect x="928" y="132" width="408" height="196" rx="24" fill="#121728" stroke="#2f3754" stroke-width="2"/>
+    <text x="964" y="182" fill="#8e96b0" font-size="16" font-weight="600" letter-spacing="2">ARSITEKTUR MODEL</text>
+    <text x="964" y="246" fill="#f5f4ef" font-size="52" font-weight="700">YOLOv11</text>
+    <text x="964" y="288" fill="#a3a8bd" font-size="19">Object Detection · Deep Learning</text>
+
+    <!-- Card 2: Classes -->
+    <rect x="928" y="356" width="192" height="172" rx="24" fill="#121728" stroke="#2f3754" stroke-width="2"/>
+    <text x="958" y="404" fill="#8e96b0" font-size="15" font-weight="600" letter-spacing="2">KELAS</text>
+    <text x="958" y="468" fill="url(#accent)" font-size="58" font-weight="700">30</text>
+    <text x="958" y="502" fill="#a3a8bd" font-size="17">Objek bahan</text>
+
+    <!-- Card 3: Confidence -->
+    <rect x="1144" y="356" width="192" height="172" rx="24" fill="#121728" stroke="#2f3754" stroke-width="2"/>
+    <text x="1174" y="404" fill="#8e96b0" font-size="15" font-weight="600" letter-spacing="2">CONF</text>
+    <text x="1174" y="468" fill="#8de6b0" font-size="58" font-weight="700">0,1</text>
+    <text x="1174" y="502" fill="#a3a8bd" font-size="17">Threshold</text>
+
+    <!-- Card 4: Pipeline -->
+    <rect x="928" y="556" width="408" height="296" rx="24" fill="#121728" stroke="#2f3754" stroke-width="2"/>
+    <text x="964" y="608" fill="#8e96b0" font-size="16" font-weight="600" letter-spacing="2">PROSES PIPELINE</text>
+
+    <rect x="964" y="638" width="336" height="52" rx="14" fill="#1c233a" stroke="#353f61"/>
+    <circle cx="994" cy="664" r="7" fill="#a9b8ff"/>
+    <text x="1016" y="670" fill="#e5e6f1" font-size="19" font-weight="600">01 · Input Citra &amp; Preprocessing</text>
+
+    <rect x="964" y="704" width="336" height="52" rx="14" fill="#1c233a" stroke="#9b8cff" stroke-opacity="0.55"/>
+    <circle cx="994" cy="730" r="7" fill="#d2b4ff"/>
+    <text x="1016" y="736" fill="#e5e6f1" font-size="19" font-weight="600">02 · Inferensi YOLOv11 (30 Kelas)</text>
+
+    <rect x="964" y="770" width="336" height="52" rx="14" fill="#1c233a" stroke="#353f61"/>
+    <circle cx="994" cy="796" r="7" fill="#8de6b0"/>
+    <text x="1016" y="802" fill="#e5e6f1" font-size="19" font-weight="600">03 · Filter Threshold 0,1 &amp; Output</text>
+  </g>
+
+  <!-- Footer label -->
+  <text x="64" y="922" font-family="Arial, sans-serif" font-size="18" fill="#707996">habisin.my.id/#/ai · Computer Vision Object Detection</text>
+</svg>
